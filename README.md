@@ -1,16 +1,20 @@
-## Hi there 👋
+## Hi, I'm Hiba Malik 👋
 
-<!--
-**hibamalikhbl-create/hibamalikhbl-create** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder & CEO of **AM Marktech**, digital marketing strategist, and CS50 learner.
 
-Here are some ideas to get you started:
+## Certifications
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Harvard University — CS50's Introduction to Programming with R (CS50R)
+- **Issued:** December 2026
+- **Credential ID:** `d12a5ed1-73ab-4bf2-90de-2ee0cbddcb9b`
+- **Verify:** [View Official CS50 Certificate](https://cs50.harvard.edu/certificates/d12a5ed1-73ab-4bf2-90de-2ee0cbddcb9b)
+
+![Hiba Malik — Harvard CS50R Certificate](cs50r-certificate.png)
+
+
+
+
+
+
+
+
